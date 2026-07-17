@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant Website</title>
+
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
+    <!-- Bootstrap CSS -->
+
+    <link href="CSS/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- <link rel="stylesheet" href="CSS/bootstrap.min.css"> -->
+</head>
+
+<body>
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold text-danger" href="#">
+                Foodie
+            </a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+
+                </ul>
+
+                <!-- Button -->
+                <a href="#" class="btn btn-danger px-4">
+                    Book Table
+                </a>
+
+            </div>
+
+        </div>
+    </nav>
+    <!-- Navbar End -->
+<!-- Hero Slider Start -->
+<section id="hero">
+    <div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="assets/Hero_img.png" class="d-block w-100" alt="Food 1">
+
+                <div class="carousel-caption">
+                    <h1>Welcome to Foodie</h1>
+                    <p>Enjoy Fresh & Delicious Food Every Day</p>
+                    <a href="#" class="btn btn-danger">Book Table</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="assets/hero_img1.jpg" class="d-block w-100" alt="Food 2">
+
+                <div class="carousel-caption">
+                    <h1>Tasty & Healthy Meals</h1>
+                    <p>Prepared by Professional Chefs</p>
+                    <a href="#" class="btn btn-warning">Our Menu</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="assets/hero_img2.jpg" class="d-block w-100" alt="Food 3">
+
+                <div class="carousel-caption">
+                    <h1>Best Restaurant in Town</h1>
+                    <p>Experience Amazing Taste & Quality</p>
+                    <a href="#" class="btn btn-success">Order Now</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Previous Button -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <!-- Next Button -->
+        <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</section>
+<!-- Hero Slider End -->
+
+
+<!-- About Section Start -->
+<section class="py-5" id="about">
+    <div class="container">
+        <div class="row align-items-center g-4">
+
+            <!-- Image -->
+            <div class="col-lg-6">
+                <img src="assets/about.avif" alt="About Restaurant"
+                    class="img-fluid rounded shadow">
+            </div>
+
+            <!-- Content -->
+            <div class="col-lg-6">
+                <h5 class="text-danger fw-bold">About Us</h5>
+                <h2 class="fw-bold mb-3">
+                    Welcome to Foodie Restaurant
+                </h2>
+
+                <p class="text-secondary">
+                    We serve fresh, healthy, and delicious food prepared with
+                    high-quality ingredients. Our experienced chefs ensure every
+                    meal is full of flavor and made with care.
+                </p>
+
+                <p class="text-secondary">
+                    Whether you're dining with family, friends, or celebrating a
+                    special occasion, Foodie Restaurant is the perfect place to
+                    enjoy unforgettable meals.
+                </p>
+
+                <a href="#" class="btn btn-danger mt-2">
+                    Learn More
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- About Section End -->
+
+<!-- Menu Section Start -->
+<section class="py-5" id="menu">
+    <div class="container">
+
+        <!-- Section Title -->
+        <div class="text-center mb-5">
+            <h5 class="text-danger fw-bold">Our Menu</h5>
+            <h2 class="fw-bold">Popular Dishes</h2>
+            <p class="text-muted">
+                Enjoy our delicious and freshly prepared meals.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Item 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="assets/menu.jfif" class="card-img-top" alt="Burger">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Cheese Burger</h5>
+                        <p class="card-text text-muted">
+                            Fresh beef burger with cheese and vegetables.
+                        </p>
+                        <h4 class="text-danger">$12</h4>
+                        <a href="#" class="btn btn-danger">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="assets/menu.jfif" class="card-img-top" alt="Pizza">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Italian Pizza</h5>
+                        <p class="card-text text-muted">
+                            Crispy crust topped with fresh cheese and vegetables.
+                        </p>
+                        <h4 class="text-danger">$15</h4>
+                        <a href="#" class="btn btn-danger">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="assets/menu.jfif" class="card-img-top" alt="Pasta">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Creamy Pasta</h5>
+                        <p class="card-text text-muted">
+                            Rich creamy pasta with herbs and parmesan cheese.
+                        </p>
+                        <h4 class="text-danger">$10</h4>
+                        <a href="#" class="btn btn-danger">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="assets/menu.jfif" class="card-img-top" alt="Steak">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Grilled Steak</h5>
+                        <p class="card-text text-muted">
+                            Juicy grilled steak served with fresh vegetables.
+                        </p>
+                        <h4 class="text-danger">$20</h4>
+                        <a href="#" class="btn btn-danger">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="assets/menu.jfif"class="card-img-top" alt="Chicken">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fried Chicken</h5>
+                        <p class="card-text text-muted">
+                            Crispy fried chicken served with french fries.
+                        </p>
+                        <h4 class="text-danger">$14</h4>
+                        <a href="#" class="btn btn-danger">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="assets/menu.jfif" class="card-img-top" alt="Salad">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fresh Salad</h5>
+                        <p class="card-text text-muted">
+                            Healthy mixed vegetable salad with olive oil dressing.
+                        </p>
+                        <h4 class="text-danger">$8</h4>
+                        <a href="#" class="btn btn-danger">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- Menu Section End -->
+
+<!-- Customer Reviews Start -->
+<section class="py-5" id="reviews">
+    <div class="container">
+
+        <!-- Section Title -->
+        <div class="text-center mb-5">
+            <h5 class="text-danger fw-bold">Testimonials</h5>
+            <h2 class="fw-bold">Customer Reviews</h2>
+            <p class="text-muted">
+                See what our happy customers say about us.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Review 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm text-center p-4 h-100">
+                    <img src="assets/user.png"
+                        class="rounded-circle mx-auto mb-3"
+                        width="90"
+                        height="90"
+                        alt="Customer">
+
+                    <h5>John Smith</h5>
+
+                    <div class="text-warning fs-5 mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p class="text-muted">
+                        The food was absolutely delicious and the service was
+                        excellent. Highly recommended!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm text-center p-4 h-100">
+                    <img src="assets/user.png"
+                        class="rounded-circle mx-auto mb-3"
+                        width="90"
+                        height="90"
+                        alt="Customer">
+
+                    <h5>Emma Wilson</h5>
+
+                    <div class="text-warning fs-5 mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p class="text-muted">
+                        Fresh ingredients, friendly staff, and a wonderful
+                        atmosphere. I'll definitely come back.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm text-center p-4 h-100">
+                    <img src="assets/user.png"
+                        class="rounded-circle mx-auto mb-3"
+                        width="90"
+                        height="90"
+                        alt="Customer">
+
+                    <h5>David Brown</h5>
+
+                    <div class="text-warning fs-5 mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p class="text-muted">
+                        One of the best restaurants in town. Great food,
+                        affordable prices, and fast service.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- Customer Reviews End -->
+
+<!-- Contact Section Start -->
+<section class="py-5" id="contact">
+    <div class="container">
+
+        <!-- Section Title -->
+        <div class="text-center mb-5">
+            <h5 class="text-danger fw-bold">Contact Us</h5>
+            <h2 class="fw-bold">Get In Touch</h2>
+            <p class="text-muted">
+                We'd love to hear from you. Send us a message!
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Contact Information -->
+            <div class="col-lg-5">
+                <div class="bg-danger text-white p-4 rounded h-100">
+
+                    <h3 class="mb-4">Contact Information</h3>
+
+                    <p>
+                        <strong>Address:</strong><br>
+                        Chattogram, Bangladesh
+                    </p>
+
+                    <p>
+                        <strong>Phone:</strong><br>
+                        +880 1234-567890
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong><br>
+                        info@foodie.com
+                    </p>
+
+                    <p>
+                        <strong>Opening Hours:</strong><br>
+                        Mon - Sun: 9:00 AM - 10:00 PM
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+                <form>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <input type="text"
+                                class="form-control"
+                                placeholder="Your Name"
+                                required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <input type="email"
+                                class="form-control"
+                                placeholder="Your Email"
+                                required>
+                        </div>
+
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="text"
+                            class="form-control"
+                            placeholder="Subject">
+                    </div>
+
+                    <div class="mb-3">
+                        <textarea
+                            class="form-control"
+                            rows="5"
+                            placeholder="Your Message"
+                            required></textarea>
+                    </div>
+
+                    <button class="btn btn-danger px-4">
+                        Send Message
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- Contact Section End -->
+
+<!-- Footer Start -->
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Restaurant Info -->
+            <div class="col-md-4 mb-4">
+                <h3 class="text-danger fw-bold">Foodie</h3>
+                <p>
+                    We serve fresh, healthy, and delicious food with the best
+                    quality and excellent customer service.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-4">
+                <h4 class="mb-3">Quick Links</h4>
+
+                <ul class="list-unstyled">
+                    <li><a href="#" class="footer-link">Home</a></li>
+                    <li><a href="#about" class="footer-link">About</a></li>
+                    <li><a href="#menu" class="footer-link">Menu</a></li>
+                    <li><a href="#reviews" class="footer-link">Reviews</a></li>
+                    <li><a href="#contact" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 mb-4">
+                <h4 class="mb-3">Contact</h4>
+
+                <p><i class="bi bi-geo-alt-fill text-danger"></i> Chattogram, Bangladesh</p>
+                <p><i class="bi bi-telephone-fill text-danger"></i> +880 1234-567890</p>
+                <p><i class="bi bi-envelope-fill text-danger"></i> info@foodie.com</p>
+
+                <div class="mt-3">
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 Foodie Restaurant. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+<!-- Footer End -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

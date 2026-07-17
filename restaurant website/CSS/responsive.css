@@ -1,0 +1,46 @@
+/* Mobile */
+
+@media (max-width:768px){
+
+    .carousel-item{
+        height: 60vh;
+    }
+
+    .carousel-caption h1{
+        font-size: 2rem;
+    }
+
+    .carousel-caption p{
+        font-size: 1rem;
+    }
+
+    .carousel-caption{
+        bottom: 40%;
+    }
+
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width:768px){
+
+    .hero h1{
+        font-size: 38px;
+    }
+
+    .hero p{
+        font-size: 16px;
+    }
+
+    .navbar-nav{
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    .btn{
+        display: block;
+        width: fit-content;
+        margin: 10px auto 0;
+    }
+}
